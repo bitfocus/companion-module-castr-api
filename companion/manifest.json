@@ -5,8 +5,8 @@
 	"description": "castr.io API",
 	"version": "1.0.1",
 	"license": "MIT",
-	"repository": "git+https://github.com/m1tk4/companion-module-castr-api.git",
-	"bugs": "https://github.com/m1tk4/companion-module-castr-api/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-castr-api.git",
+	"bugs": "https://github.com/bitfocus/companion-module-castr-api/issues",
 	"maintainers": [
 		{
 			"name": "Dimitri Tarassenko",

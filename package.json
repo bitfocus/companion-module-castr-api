@@ -9,7 +9,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/m1tk4/companion-module-castr-api.git"
+		"url": "git+https://github.com/bitfocus/companion-module-castr-api.git"
 	},
 	"license": "MIT",
 	"dependencies": {
